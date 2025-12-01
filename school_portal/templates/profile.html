@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="nav">
+    <a href="{{ url_for('index') }}">Главная</a>
+    <a href="{{ url_for('tasks') }}">Задания</a>
+    <a href="{{ url_for('ranking') }}">Рейтинг</a>
+    <a href="{{ url_for('logout') }}">Выход</a>
+</div>
+
+<div class="container">
+    <h1>Личный кабинет</h1>
+    <p><b>Логин:</b> {{ user[0] }}</p>
+    <p><b>Телефон:</b> {{ user[1] }}</p>
+    <p><b>Класс:</b> {{ user[2] }}</p>
+    <p><b>Коины:</b> {{ user[3] }}</p>
+
+    <h2>История выполненных заданий</h2>
+    <table>
+        <tr>
+            <th>Задание</th>
+            <th>Дата</th>
+            <th>Коины</th>
+        </tr>
+        {% for t in history %}
+        <tr>
+            <td>{{ t[0] }}</td>
+            <td>{{ t[1] }}</td>
+            <td>{{ t[2] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>

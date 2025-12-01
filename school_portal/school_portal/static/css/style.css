@@ -1,0 +1,61 @@
+/* Градиентный фон */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ff4ecd, #6d5dfc, #46aef7);
+    background-size: 300% 300%;
+    animation: gradient 10s ease infinite;
+    color: white;
+}
+
+/* Анимация градиента */
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Навигация */
+.nav {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    text-align: center;
+    backdrop-filter: blur(15px);
+}
+
+.nav a {
+    color: #ffffff;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #ffe2ff;
+    text-shadow: 0 0 15px white;
+}
+
+/* Контейнер */
+.container {
+    max-width: 480px;
+    margin: 80px auto;
+    padding: 40px;
+    background: rgba(255,255,255,0.20);
+    border-radius: 25px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 35px rgba(0,0,0,0.2);
+}
+
+/* Заголовок */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 34px;
+}
+
+/* Поля */
+input {
+    width: 100%;

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Школьный портал</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="nav">
+    <a href="{{ url_for('index') }}">Главная</a>
+    <a href="{{ url_for('register') }}">Регистрация</a>
+    <a href="{{ url_for('login') }}">Вход</a>
+    <a href="{{ url_for('tasks') }}">Задания</a>
+    <a href="{{ url_for('ranking') }}">Рейтинг</a>
+</div>
+
+<div class="container">
+    <h1>Добро пожаловать в школьный портал!</h1>
+    <p>Выполняй задания, зарабатывай коины и смотри рейтинг класса!</p>
+</div>
+</body>
+</html>
